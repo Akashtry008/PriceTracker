@@ -1,0 +1,55 @@
+# Version control
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Generated data (mounted as volume)
+data/*.csv
+data/*.json
+data/*.db
+logs/
+outputs/
+
+# Dev/CI
+tests/
+docs/
+.github/
+Makefile
+docker-compose.yml
+Dockerfile
+.dockerignore
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets (never in image)
+.env
+.env.*
+credentials.json
+*.key

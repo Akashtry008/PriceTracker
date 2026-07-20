@@ -1,0 +1,48 @@
+# =============================================================================
+# PriceTracker .gitignore
+# =============================================================================
+
+# --- Secrets & credentials ----------------------------------------------------
+.env
+credentials.json
+*.pem
+*.key
+
+# --- Generated data -----------------------------------------------------------
+data/
+logs/
+outputs/
+screenshots/
+
+# --- Python -------------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# --- IDE & OS -----------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Playwright ---------------------------------------------------------------
+test-results/
+playwright-report/
+browser-state/
+
+# --- Docker -------------------------------------------------------------------
+docker-compose.override.yml
+
+# --- Temporary files ----------------------------------------------------------
+inspect_*.py
+*.log

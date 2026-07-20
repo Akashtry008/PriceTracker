@@ -1,0 +1,58 @@
+version: "3.8"
+
+services:
+  pricetracker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pricetracker
+    environment:
+      - BRAND_NAME=${BRAND_NAME:-Dermatouch}
+      - HEADLESS=True
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - SMTP_HOST=${SMTP_HOST:-smtp.gmail.com}
+      - SMTP_PORT=${SMTP_PORT:-587}
+      - SMTP_USERNAME=${SMTP_USERNAME:-}
+      - SMTP_PASSWORD=${SMTP_PASSWORD:-}
+      - EMAIL_FROM=${EMAIL_FROM:-}
+      - EMAIL_TO=${EMAIL_TO:-}
+      - EMAIL_ENABLED=${EMAIL_ENABLED:-True}
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./outputs:/app/outputs
+      - ./sessions:/app/data/sessions
+    command: ["run_pipeline.py", "--skip-browser"]
+
+  # Run with browser automation (discovery + scraping)
+  pricetracker-browser:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pricetracker-browser
+    environment:
+      - BRAND_NAME=${BRAND_NAME:-Dermatouch}
+      - HEADLESS=True
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./outputs:/app/outputs
+      - ./sessions:/app/data/sessions
+    command: ["run_pipeline.py"]
+    profiles:
+      - full
+
+  # Health check service
+  healthcheck:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pricetracker-healthcheck
+    entrypoint: ["python", "-m", "src.monitoring.health_check"]
+    volumes:
+      - ./data:/app/data
+    profiles:
+      - ops
