@@ -1,0 +1,10 @@
+﻿
+{"status":"success","run_id":"2026-07-20T05:54:37.322479+00:00","marketplaces":["Amazon","Flipkart","Nykaa","Myntra","J
+ioMart","FirstCry","Blinkit","Zepto","FlipkartMinutes"],"products_discovered":0,"products_scraped":433,"normalized_prod
+ucts":193,"change_events":16,"email_sent":true,"google_sheet_updated":true,"duration_seconds":25.29,"phases":[{"name":"
+normalization","status":"success","duration_seconds":2.22,"products":193,"mode":"rule_based_fallback"},{"name":"compari
+son","status":"success","duration_seconds":0.06,"events":16,"run_id":17},{"name":"google_sheets","status":"success","du
+ration_seconds":19.89,"url":"https://docs.google.com/spreadsheets/d/1rx--o6xi6gcTDHjbEqYf78bvUlSaIpHY7_cZO0X9PiM"},{"na
+me":"email","status":"success","duration_seconds":2.98}],"errors":[]}
+
+

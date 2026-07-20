@@ -1,0 +1,11 @@
+﻿python : <string>:3: SyntaxWarning: invalid escape sequence '\P'
+At line:1 char:1
++ python -c "
++ ~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<string>:3: Syn...e sequence '\P':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 11
+    cur.execute(" SELECT name FROM sqlite_master WHERE type=table\)
+                ^
+SyntaxError: unterminated string literal (detected at line 11)

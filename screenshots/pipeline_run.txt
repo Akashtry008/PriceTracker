@@ -1,0 +1,18 @@
+﻿python : [32m2026-07-20 11:23:08[0m | [33m[1mWARNING [0m | 
+[36msrc.pipeline.full_pipeline[0m:[36m_run_normalization[0m - [33m[1mClaude normalization failed (Claude API 
+error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit 
+balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 
+'request_id': 'req_011CdCnm928yd9TyiigP41rT'}), falling back to rule-based.[0m
+At line:1 char:1
++ python run_pipeline.py --skip-browser --json-only 2>&1 | Out-File -Fi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([32m2026-07-20...rule-based.[0m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[32m2026-07-20 11:24:17[0m | [33m[1mWARNING [0m | 
+[36msrc.sheets.sheets_client[0m:[36mopen_or_create_spreadsheet[0m - [33m[1mFailed to open by URL (('Connection 
+aborted.', ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', 
+None, 10053, None))), falling back to title search[0m
+[32m2026-07-20 11:24:19[0m | [31m[1mERROR   [0m | [36msrc.pipeline.full_pipeline[0m:[36m_run_sheets[0m - 
+[31m[1mgoogle_sheets failed: APIError: [403]: The user's Drive storage quota has been exceeded.[0m
+{"status":"success","run_id":"2026-07-20T05:53:05.247465+00:00","marketplaces":["Amazon","Flipkart","Nykaa","Myntra","JioMart","FirstCry","Blinkit","Zepto","FlipkartMinutes"],"products_discovered":0,"products_scraped":433,"normalized_products":193,"change_events":16,"email_sent":true,"google_sheet_updated":false,"duration_seconds":77.64,"phases":[{"name":"normalization","status":"success","duration_seconds":3.35,"products":193,"mode":"rule_based_fallback"},{"name":"comparison","status":"success","duration_seconds":0.07,"events":16,"run_id":16},{"name":"google_sheets","status":"failure","duration_seconds":70.59,"error":"APIError: [403]: The user's Drive storage quota has been exceeded."},{"name":"email","status":"success","duration_seconds":3.31}],"errors":["google_sheets: APIError: APIError: [403]: The user's Drive storage quota has been exceeded."]}

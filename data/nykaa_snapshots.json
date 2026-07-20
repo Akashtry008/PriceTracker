@@ -1,0 +1,74 @@
+[
+  {
+    "marketplace":"Nykaa",
+    "product_id":"8938708",
+    "product_name":"Dermatouch Dailyglow Bright & Even Skin Tone Face Wash",
+    "product_url":"https:\/\/www.nykaa.com\/dermatouch-dailyglow-bright-even-skin-tone-face-wash\/p\/8938708?productId=8938708&pps=1",
+    "selling_price":null,
+    "mrp":null,
+    "discount_percent":null,
+    "stock_status":"IN_STOCK",
+    "currency":"INR",
+    "scraped_at":"2026-07-20T05:01:38.653401+00:00"
+  },
+  {
+    "marketplace":"Nykaa",
+    "product_id":"8938710",
+    "product_name":"Dermatouch Bye Bye Pigmentation Face Wash",
+    "product_url":"https:\/\/www.nykaa.com\/dermatouch-bye-bye-pigmentation-face-wash\/p\/8938710?productId=8938710&pps=2",
+    "selling_price":null,
+    "mrp":null,
+    "discount_percent":null,
+    "stock_status":"IN_STOCK",
+    "currency":"INR",
+    "scraped_at":"2026-07-20T05:01:44.455750+00:00"
+  },
+  {
+    "marketplace":"Nykaa",
+    "product_id":"21243077",
+    "product_name":"Dermatouch Kojic Acid 2% Cream",
+    "product_url":"https:\/\/www.nykaa.com\/dermatouch-kojic-acid-2percent-cream\/p\/21243077?productId=21243077&pps=3",
+    "selling_price":null,
+    "mrp":null,
+    "discount_percent":null,
+    "stock_status":"IN_STOCK",
+    "currency":"INR",
+    "scraped_at":"2026-07-20T05:01:49.509413+00:00"
+  },
+  {
+    "marketplace":"Nykaa",
+    "product_id":"15598593",
+    "product_name":"Dermatouch Kojic Acid 1% Soap With Glutathione",
+    "product_url":"https:\/\/www.nykaa.com\/dermatouch-kojic-acid-1percent-soap-with-glutathione\/p\/15598593?productId=15598593&pps=4",
+    "selling_price":null,
+    "mrp":null,
+    "discount_percent":null,
+    "stock_status":"IN_STOCK",
+    "currency":"INR",
+    "scraped_at":"2026-07-20T05:01:53.897625+00:00"
+  },
+  {
+    "marketplace":"Nykaa",
+    "product_id":"15598597",
+    "product_name":"Dermatouch Multivitamin SPF 50 PA+++ Sunscreen Gel",
+    "product_url":"https:\/\/www.nykaa.com\/dermatouch-multivitamin-spf-50-pa-sunscreen-gel\/p\/15598597?productId=15598597&pps=5",
+    "selling_price":null,
+    "mrp":null,
+    "discount_percent":null,
+    "stock_status":"IN_STOCK",
+    "currency":"INR",
+    "scraped_at":"2026-07-20T05:02:01.333310+00:00"
+  },
+  {
+    "marketplace":"Nykaa",
+    "product_id":"12230575",
+    "product_name":"Dermatouch Bright & Even Skin Tone Face Wash",
+    "product_url":"https:\/\/www.nykaa.com\/dermatouch-bright-even-tone-face-wash-for-uneven-tone\/p\/12230575?productId=12230575&pps=6",
+    "selling_price":null,
+    "mrp":null,
+    "discount_percent":null,
+    "stock_status":"IN_STOCK",
+    "currency":"INR",
+    "scraped_at":"2026-07-20T05:02:09.873048+00:00"
+  }
+]

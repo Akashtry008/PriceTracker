@@ -8,11 +8,11 @@ credentials.json
 *.pem
 *.key
 
-# --- Generated data -----------------------------------------------------------
-data/
-logs/
-outputs/
-screenshots/
+# --- Generated data (intentionally tracked for demo) ---
+# data/
+# logs/
+# outputs/
+# screenshots/
 
 # --- Python -------------------------------------------------------------------
 __pycache__/
